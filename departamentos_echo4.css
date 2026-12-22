@@ -1,0 +1,12 @@
+/*decoramos*/
+.decora {
+    display: inline-block;
+}
+.decora th,
+.decora td {
+    border: 1px solid #abc;
+    padding: 10px;
+}
+.decora th{
+    background: #abc;
+}
